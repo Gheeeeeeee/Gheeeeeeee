@@ -1,10 +1,6 @@
-- 👋 Hi, I’m @Gheeeeeeee
-- 👀 I’m still newbie who wanna learn about IT
-- 🌱 I’m currently learning C++, and wanna expert about algorithm and data struct first
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: MEN
-- ⚡ Fun fact: i am dumb
+I was never really good at anything except for the ability to learn.
+
+— Kanye West
 
 <!---
 Gheeeeeeee/Gheeeeeeee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
