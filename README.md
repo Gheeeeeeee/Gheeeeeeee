@@ -1,5 +1,4 @@
-hello there i am using whatsapp!!
-
+The point of life is getting shit done and being happy
 — Kanye West
 
 <!---
