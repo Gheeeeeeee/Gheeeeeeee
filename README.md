@@ -1,4 +1,4 @@
-I was never really good at anything except for the ability to learn.
+hello there i am using whatsapp!!
 
 — Kanye West
 
